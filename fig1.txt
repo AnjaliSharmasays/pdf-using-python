@@ -1,0 +1,2 @@
+Figure 1: Relationship between Fare and Survival Count in the Titanic Dataset. The bar chart illustrates that passengers who paid higher fares had a markedly greater survival count compared to those who paid lower fares. This trend reflects the historical reality that higher-fare passengers, often traveling in higher-class cabins, had better access to lifeboats and rescue efforts during the Titanic disaster.
+Data source: Kaggle – Titanic Dataset.
